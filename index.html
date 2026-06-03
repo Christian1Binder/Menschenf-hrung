@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menschenführung in der Bundeswehr - Seminarplattform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Menschenführung in der Bundeswehr</h1>
+            <p class="subtitle">Seminarunterrichtung | 4 UE à 45 Minuten | inklusive Pausen</p>
+
+            <div class="status-bar">
+                <div class="status-item"><strong>Gesamtzeit Seminar:</strong> 180 Min. (4 UE)</div>
+                <div class="status-item"><strong>Pausen:</strong> 3 × 10 Min.</div>
+                <div class="status-item"><strong>Durchführung:</strong> HS 93 AG 1 / HS 94 AG 1</div>
+                <div class="status-item"><strong>Leitung:</strong> InChef</div>
+                <div class="status-item"><strong>Aktuelle Phase:</strong> <span id="current-phase-display">Keine</span></div>
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#overview">Übersicht</a></li>
+                <li><a href="#ue1">UE 1</a></li>
+                <li><a href="#pause1">P 1</a></li>
+                <li><a href="#ue2">UE 2</a></li>
+                <li><a href="#pause2">P 2</a></li>
+                <li><a href="#ue3">UE 3</a></li>
+                <li><a href="#pause3">P 3</a></li>
+                <li><a href="#ue4">UE 4</a></li>
+                <li><a href="#tools">Tools</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container">
+        <!-- Startseite / Seminarübersicht -->
+        <section id="overview" class="card">
+            <h2>Seminarrahmen</h2>
+            <div class="grid">
+                <div>
+                    <p><strong>Thema:</strong> Menschenführung in der Bundeswehr</p>
+                    <p><strong>Leitung:</strong> InChef</p>
+                    <p><strong>Durchführung:</strong> HS 93 AG 1 / HS 94 AG 1</p>
+                    <p><strong>Dauer:</strong> 4 UE à 45 Min. + Pausen + 1 UE Auswertung</p>
+                </div>
+                <div>
+                    <p><strong>Ort:</strong> Stammhörsaal / n. Absprache</p>
+                    <p><strong>Teilnehmende:</strong> Hörsaal</p>
+                    <p><strong>Ausbildungsform:</strong> Seminar (6-Phasen-Modell)</p>
+                </div>
+            </div>
+            <h3>Inhalte</h3>
+            <ul>
+                <li>Kommunikationsarten & -modelle</li>
+                <li>Gesprächstechniken</li>
+                <li>Konfliktanalyse & -bewältigung</li>
+                <li>Resilienz & Führungskultur in der Bw</li>
+            </ul>
+            <div class="info-box">
+                <p><strong>Zielsetzung:</strong> Weiterentwicklung der Ausbildungsbefähigung unter Berücksichtigung didaktischer Grundsätze; selbstständige Vorbereitung und Durchführung des Seminars.</p>
+            </div>
+        </section>
+
+        <!-- Unterrichtseinheit 1 -->
+        <section id="ue1" class="card ue-card" data-ue-id="ue1">
+            <div class="card-header">
+                <h2>1. Unterrichtseinheit – Einstieg und Grundlagen</h2>
+                <div class="timer" id="timer-ue1">45:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('ue1', 2700)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('ue1')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('ue1', 2700)">Reset</button>
+                </div>
+            </div>
+
+            <div class="phases">
+                <div class="phase-row" id="phase-1a">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">a. Einstieg mit Video</span>
+                    <button class="btn-active" onclick="setActivePhase('1a', 'UE 1: Einstieg mit Video')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-1b">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">10 Min</span>
+                    <span class="phase-title">b. Fokus-Mindmap</span>
+                    <button class="btn-active" onclick="setActivePhase('1b', 'UE 1: Fokus-Mindmap')">Aktiv setzen</button>
+                    <a href="mindmap.html" class="btn-tool-link">Mindmap öffnen</a>
+                </div>
+                <div class="phase-row" id="phase-1c">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">c. Strukturierung und Ergänzung</span>
+                    <button class="btn-active" onclick="setActivePhase('1c', 'UE 1: Strukturierung')">Aktiv setzen</button>
+                    <div class="phase-details">
+                        Nach: Kommunikationsarten, Gesprächstechniken, Konfliktbewältigung, Führungskultur.
+                    </div>
+                </div>
+                <div class="phase-row" id="phase-1d">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">20 Min</span>
+                    <span class="phase-title">d. Kompakter Grundlageninput</span>
+                    <button class="btn-active" onclick="setActivePhase('1d', 'UE 1: Grundlageninput')">Aktiv setzen</button>
+                    <div class="phase-details">
+                        Spannungsfeld Auftrag/Verantwortung, Kommunikationsmodelle, Konfliktanalyse, Resilienz.
+                    </div>
+                </div>
+                <div class="phase-row" id="phase-1e">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">e. Abschluss der 1. UE</span>
+                    <button class="btn-active" onclick="setActivePhase('1e', 'UE 1: Abschluss')">Aktiv setzen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pause 1 -->
+        <section id="pause1" class="card pause-card" data-ue-id="p1">
+            <div class="card-header">
+                <h2>Pause 1</h2>
+                <div class="timer" id="timer-p1">10:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('p1', 600)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('p1')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('p1', 600)">Reset</button>
+                </div>
+            </div>
+            <p>Kurze Unterbrechung vor der textgestützten Gruppenarbeitsphase.</p>
+        </section>
+
+        <!-- Unterrichtseinheit 2 -->
+        <section id="ue2" class="card ue-card" data-ue-id="ue2">
+            <div class="card-header">
+                <h2>2. Unterrichtseinheit – Textgestützte Arbeitsphase</h2>
+                <div class="timer" id="timer-ue2">45:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('ue2', 2700)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('ue2')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('ue2', 2700)">Reset</button>
+                </div>
+            </div>
+
+            <p class="intro-text">Die Arbeitsphase wird mit vorgegebenen Texten durchgeführt. Jede Gruppe erhält einen eigenen Basistext und erstellt daraus einen verwendbaren Seminarbaustein.</p>
+
+            <div class="info-box accent-box">
+                <h3>Ergebnisformat der Gruppenarbeit</h3>
+                <ul>
+                    <li>Kernaussage</li>
+                    <li>Bundeswehr-Bezug</li>
+                    <li>Praxisbeispiel</li>
+                    <li>Handlungsempfehlung</li>
+                    <li>Methodische Umsetzung</li>
+                    <li>Sicherungsfrage</li>
+                </ul>
+            </div>
+
+            <div class="phases">
+                <div class="phase-row" id="phase-2a">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">a. Einstieg mit Arbeitsauftrag</span>
+                    <button class="btn-active" onclick="setActivePhase('2a', 'UE 2: Arbeitsauftrag')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-2b">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">35 Min</span>
+                    <span class="phase-title">b. Arbeitsphase der Arbeitsgruppen</span>
+                    <button class="btn-active" onclick="setActivePhase('2b', 'UE 2: Gruppenarbeit')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-2c">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">c. Abschluss der UE</span>
+                    <button class="btn-active" onclick="setActivePhase('2c', 'UE 2: Abschluss')">Aktiv setzen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pause 2 -->
+        <section id="pause2" class="card pause-card" data-ue-id="p2">
+            <div class="card-header">
+                <h2>Pause 2</h2>
+                <div class="timer" id="timer-p2">10:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('p2', 600)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('p2')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('p2', 600)">Reset</button>
+                </div>
+            </div>
+            <p>Kurze Unterbrechung vor der Ergebnisvorstellung.</p>
+        </section>
+
+        <!-- Unterrichtseinheit 3 -->
+        <section id="ue3" class="card ue-card" data-ue-id="ue3">
+            <div class="card-header">
+                <h2>3. Unterrichtseinheit – Vorstellung, Auswertung und Zusammenfassung</h2>
+                <div class="timer" id="timer-ue3">45:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('ue3', 2700)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('ue3')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('ue3', 2700)">Reset</button>
+                </div>
+            </div>
+
+            <div class="phases">
+                <div class="phase-row" id="phase-3a">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">12 Min</span>
+                    <span class="phase-title">a. Vorstellung AG 2 (Führungskultur)</span>
+                    <button class="btn-active" onclick="setActivePhase('3a', 'UE 3: Vorstellung AG 2')">Aktiv setzen</button>
+                    <div class="phase-details">
+                        Quelle: <a href="https://www.bundeswehr.de/de/organisation/zentrum-innere-fuehrung/handbuch-innere-fuehrung" target="_blank">Handbuch Innere Führung</a>. Fokus: Vorbild, Verantwortung, Vertrauen, Auftrag, Fürsorge.
+                    </div>
+                </div>
+                <div class="phase-row" id="phase-3b">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">2 Min</span>
+                    <span class="phase-title">b. Auswerten der Präsentation</span>
+                    <button class="btn-active" onclick="setActivePhase('3b', 'UE 3: Auswertung AG 2')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-3c">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">12 Min</span>
+                    <span class="phase-title">c. Vorstellung AG 3 (Kommunikation)</span>
+                    <button class="btn-active" onclick="setActivePhase('3c', 'UE 3: Vorstellung AG 3')">Aktiv setzen</button>
+                    <div class="phase-details">
+                        Quelle: <a href="https://www.uni-giessen.de/de/org/admin/dez/c/personalentwicklung/weitere-angebote/dat/dat_jg_bar/gz_bar" target="_blank">Gesprächsführung</a>. Fokus: Respektvolle Kommunikation, aktives Zuhören, Feedback.
+                    </div>
+                </div>
+                <div class="phase-row" id="phase-3d">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">2 Min</span>
+                    <span class="phase-title">d. Auswerten der Präsentation</span>
+                    <button class="btn-active" onclick="setActivePhase('3d', 'UE 3: Auswertung AG 3')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-3e">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">12 Min</span>
+                    <span class="phase-title">e. Vorstellung AG 4 (Konflikt/Resilienz)</span>
+                    <button class="btn-active" onclick="setActivePhase('3e', 'UE 3: Vorstellung AG 4')">Aktiv setzen</button>
+                    <div class="phase-details">
+                        Quelle: <a href="https://www.hs-osnabrueck.de/fileadmin/HSOS/Homepages/LearningCenter/Dateien/Toolbox/TuE/Konfliktgespraech_fuehren.pdf" target="_blank">Konfliktgespräch führen</a>. Fokus: Deeskalation, Konfliktbewältigung, Resilienz.
+                    </div>
+                </div>
+                <div class="phase-row" id="phase-3f">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">2 Min</span>
+                    <span class="phase-title">f. Auswerten der Präsentation</span>
+                    <button class="btn-active" onclick="setActivePhase('3f', 'UE 3: Auswertung AG 4')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-3g">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">3 Min</span>
+                    <span class="phase-title">g. Abschluss der 3. UE</span>
+                    <button class="btn-active" onclick="setActivePhase('3g', 'UE 3: Abschluss')">Aktiv setzen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pause 3 -->
+        <section id="pause3" class="card pause-card" data-ue-id="p3">
+            <div class="card-header">
+                <h2>Pause 3</h2>
+                <div class="timer" id="timer-p3">10:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('p3', 600)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('p3')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('p3', 600)">Reset</button>
+                </div>
+            </div>
+            <p>Kurze Unterbrechung vor Vertiefung und Erfolgskontrolle.</p>
+        </section>
+
+        <!-- Unterrichtseinheit 4 -->
+        <section id="ue4" class="card ue-card" data-ue-id="ue4">
+            <div class="card-header">
+                <h2>4. Unterrichtseinheit – Rückschau, Zusammenfassung und Vertiefung</h2>
+                <div class="timer" id="timer-ue4">45:00</div>
+                <div class="timer-controls">
+                    <button class="btn-start" onclick="startTimer('ue4', 2700)">Start</button>
+                    <button class="btn-pause" onclick="pauseTimer('ue4')">Pause</button>
+                    <button class="btn-reset" onclick="resetTimer('ue4', 2700)">Reset</button>
+                </div>
+            </div>
+
+            <div class="phases">
+                <div class="phase-row" id="phase-4a">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">a. Rückschau der Inhalte</span>
+                    <button class="btn-active" onclick="setActivePhase('4a', 'UE 4: Rückschau')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-4b">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">15 Min</span>
+                    <span class="phase-title">b. Zusammenfassung</span>
+                    <button class="btn-active" onclick="setActivePhase('4b', 'UE 4: Zusammenfassung')">Aktiv setzen</button>
+                </div>
+                <div class="phase-row" id="phase-4c">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">20 Min</span>
+                    <span class="phase-title">c. Vertiefung mit Hangman</span>
+                    <button class="btn-active" onclick="setActivePhase('4c', 'UE 4: Hangman Vertiefung')">Aktiv setzen</button>
+                    <a href="hangman.html" class="btn-tool-link">Hangman öffnen</a>
+                </div>
+                <div class="phase-row" id="phase-4d">
+                    <input type="checkbox" class="phase-check" onchange="updateProgress()">
+                    <span class="phase-time">5 Min</span>
+                    <span class="phase-title">d. Ausklang des Seminars</span>
+                    <button class="btn-active" onclick="setActivePhase('4d', 'UE 4: Ausklang')">Aktiv setzen</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Abschlussbereich -->
+        <section id="conclusion" class="card">
+            <h2>Abschluss des Seminars</h2>
+            <p>Der Ausbildungsteil ist abgeschlossen. Im Anschluss erfolgt die Auswertung durch den InChef.</p>
+            <div class="info-box">
+                <p><strong>Auswertung InChef:</strong> 1 Unterrichtseinheit</p>
+            </div>
+        </section>
+
+        <!-- Toolbereich -->
+        <section id="tools" class="card">
+            <h2>Seminarwerkzeuge</h2>
+            <div class="tool-grid">
+                <a href="mindmap.html" class="tool-card">
+                    <h3>Mindmap</h3>
+                    <p>Fokus-Mindmap zur Sammlung und Strukturierung zentraler Begriffe.</p>
+                </a>
+                <a href="hangman.html" class="tool-card">
+                    <h3>Hangman</h3>
+                    <p>Spielerische Vertiefung und Erfolgskontrolle zentraler Begriffe.</p>
+                </a>
+            </div>
+        </section>
+
+        <!-- Admin / Reset -->
+        <section id="admin" class="admin-section">
+            <button id="reset-progress" class="btn-reset-all" onclick="resetAllProgress()">Seminarfortschritt zurücksetzen</button>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 HS 93 AG 1 / HS 94 AG 1 - Menschenführung in der Bundeswehr</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
